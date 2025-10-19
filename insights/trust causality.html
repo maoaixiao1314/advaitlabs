@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Insights | Advaita</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+        <link href="/style.css" rel="stylesheet">
+    </head>
+    <body class="bg-[#0D1329] overflowx-hidden"></body>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+
+    <header class="z-10 relative">
+        <div id="menuwrapper" class="container mx-auto px-4 sm:px-12 sm:h-[120px] flex flex-row justify-between items-center">
+            <a href="/"><img src="/assets/img/logo.png" alt="logo" class="h-6"></a>
+            <div
+                class="flex items-center h-20 sm:hidden">
+                <!-- Hamburger Menu for Mobile -->
+                <button id="menuButton" class="sm:hidden w-10 h-10 flex justify-center items-center text-white focus:outline-none">
+                    <img src="/assets/img/menu icon.svg" alt="menu icon" class="w-6 h-6">
+                </button>
+            </div>
+            <!-- Center-aligned Navigation Items -->
+            <ul id="menu" class="hidden sm:flex space-x-4 sm:relative">
+                <li>
+                    <a href="/about.html" class="text-white font-bold hover:text-gray-300">ABOUT</a>
+                </li>
+                <li>
+                    <a href="#research" class="text-white font-bold hover:text-gray-300">RESEARCH FOCUS</a>
+                </li>
+                <li>
+                    <a href="/insights.html" class="text-white font-bold hover:text-gray-300">INSIGHTS</a>
+                </li>
+                <li>
+                    <a href="https://github.com/hetu-project" target="_blank" class="text-white font-bold hover:text-gray-300">HETU</a>
+                </li>
+
+                <li>
+                    <a href="https://github.com/sanata-project" target="_blank" class="text-white font-bold hover:text-gray-300">SANATA</a>
+                </li>
+
+            </ul>
+
+        </div>
+    </header>
+    <main>
+        <section class="relative mt-12 mb-24 sm:mb-44" id="research">
+            <img src="/assets/img/bg.webp" alt="" class="absolute max-w-[180vw] sm:max-w-[140vw] left-[-70%] sm:left-[-2%] top-[-15%] sm:top-[-42%]">
+
+            <div class="relative title-box sm:h-20 sm:mb-10 py-6 sm:py-0 gap-4 sm:gap-0 flex flex-col sm:flex-row sm:items-center justify-between sm:max-w-5xl sm:mx-auto">
+<h2 class="inline font-extrabold text-xl sm:text-2xl lg:text-3xl text-white border-b border-dotted">INSIGHTS</h2>
+
+
+
+            </div>
+            <div class="flex flex-col sm:max-w-5xl sm:mx-auto gap-8 sm:gap-6">
+                <div class="text-center text-white w-full mb-10 sm:mb-20">
+                    <p class="text-lg sm:text-3xl font-bold mb-4 sm:mb-8">Analyzing Trust with Causality</p>
+
+
+                    <p class="text-sm">14 Set 2023</p>
+                </div>
+                <p class="text-white text-xl mb-4 sm:mb-5 font-semibold">Not to trust a system, but a proposition.</p>
+                <p class="text-white text-xl mb-8 sm:mb-10">While “trust X system” is a more common expression, it always means trusting the most important property of X. Trusting Bitcoin makes no sense, instead we mostly care about whether we can trust Bitcoin to work reliably as a concurrency. “Bitcoin is concurrency” is, although informal, a proposition. When we analyze whether the total amount of required trust is reduced (i.e. we are one step closer to trust minimization) when we are working with a certain system, we analyze only the propositions that we care about, in other word, only the properties of the system that we care about. For example if we only care whether a concurrency can sustain value, Bitcoin may be easier to trust than some kind of cash; but if we further care whether the currency still works when humans are losing electricity power, cash could be more trustable.</p>
+
+                <p class="text-white text-xl mb-4 sm:mb-5 font-semibold">Minimal trust not by minimal knowledge.</p>
+                <p class="text-white text-xl mb-8 sm:mb-10">A common understanding of the advantage of Bitcoin compared to governed concurrencies is that the trust to Bitcoin relies on “less knowledge”, or at least “less hidden knowledge”. Everyone, even the alienwares on their day 1 on earth, only need to read through Bitcoin’s whitepaper in order to (hopefully) trust it, while it’s hard to say how much portion of human history is involved to trust a governed concurrency. This common understanding, while partially applied to early trust minimization projects, does not reveal the essential source of minimized trust and could have negative effects on designing new systems. It tends to “simple” systems, that all the rules and involved technical details must fit into one whitepaper, and fit into one brain. More importantly, knowledge is not interactable. The cost of reducing trust is the immutability of the built system. If trust actually comes from the common knowledge among participants, then there shall be no way to enhance a system. Any attemption of enhancement must introduce new knowledge, resulting in a system that may be better in other ways but must be harder to trust. If we want to prove our system will always be easier to be trusted even if it involves more and more knowledge over the time, we need to find another constant value.</p>
+
+
+                <p class="text-white text-xl mb-4 sm:mb-5 font-semibold">Minimal trust by minimal “moving parts”.</p>
+                <p class="text-white text-xl mb-4 sm:mb-5">The amount of trust we put into a concurrency system is not correspondence to how much we have to learn about it, but how much we cannot learn about it. The “moving parts” is a common way to describe these hidden components, but the uncertainty may not be temporal. The moving parts are still there even if we only statically analyze the system. It’s the “black box” that prevents us from going any further to reason about the system. But why? Why could it stop us, and why do we want to reason about them in the first place? The disconnection of causality.</p>
+                <p class="text-white text-xl mb-8 sm:mb-10">Notice that in this article, causality refers to both the “happen-before relationship” (e.g. I buy a cake only because today is my birthday) and “sufficient condition” of the proposition we are studying (e.g. Natural numbers are infinite only because every natural number has its successor), and we implicitly assume they can be unified. Trust only happens on the boundary of causality. We don’t need to trust any specific coin (that is believed to be even) to produce fair results. We only need to trust the physical laws, and the belief of the physical laws will apply to the coin. This is the exact same reason why we don’t need to trust any specific Bitcoin miner, because when we are backward reasoning about the causality, they are never in our way. The Bitcoin protocol (almost) decouples the sufficient conditions of the concurrency properties with participants’ behaviors, so there’s not a single step where we need to think about “I need this specific participant to act correctly in order to keep my Bitcoin safe, but how can I ensure that?”. On the contrary, if in a system there is some causality that is missing (“He will return the money I borrowed to him because?”), then trust must take in place to “act as” the causality.</p>
+
+                <p class="text-white text-xl mb-4 sm:mb-5 font-semibold">Causality across participants.</p>
+                <p class="text-white text-xl mb-8 sm:mb-10">A naive analysis may end up with the conclusion that participants are the dead ends of causality, since (at least some of the) participants have free wills and may behave arbitrarily. To push the analysis further, we came up with a model called “ration”, which could give us some approximated causality under certain circumstances. In some sense, the more transparent the causality is, the more “rational” a participant is, and the less trust is required. One example of today is the AI participants whose weight networks are open accessible, which effectively makes them completely transparent in respect to causality. Some may even not consider them as participants at all, while the others have a different definition of causality and need to gain some trust on them when necessary. This is an irrelevant open problem.</p>
+
+                <p class="text-white text-xl mb-4 sm:mb-5 font-semibold">Participants in a minimal-trust system.</p>
+                <p class="text-white text-xl mb-8 sm:mb-10">While bypassing participants in the sense of causality is the proven way to achieve trust minimization, we must loosen this restriction to build evolvable systems. Trust minimization is not assuming everyone (with free wills) is faulty and trying to “tolerate” them or “regulate” them. Trust minimization is about balancing between creativity and ration, and the ultimate trust minimization systems must be the ones who maximize the flexibility while still keeping the essential causality clear.</p>
+            </div>
+        </section>
+    </main>
+<footer class="sm:h-40 px-4 sm:px-12 pb-12 flex flex-col sm:flex-row sm:justify-between items-start sm:items-end gap-10 sm:gap-0 relative z-10">
+
+        <div class="flex flex-col">
+            <a href="./about.html">
+                <h3 class="text-white font-medium text-lg lg:text-xl sm:text-3xl">ABOUT</h3>
+            </a>
+            <a href="./#research">
+                <h3 class="text-white font-medium text-lg lg:text-xl sm:text-3xl">RESEARCH FOCUS</h3>
+            </a>
+            <a href="./insights.html">
+                <h3 class="text-white font-medium text-lg lg:text-xl sm:text-3xl">INSIGHTS</h3>
+            </a>
+            <a href="https://github.com/hetu-project" target="_blank">
+                <h3 class="text-white font-medium text-lg lg:text-xl sm:text-3xl">HETU</h3>
+            </a>
+            <a href="https://github.com/sanata-project" target="_blank">
+                <h3 class="text-white font-medium text-lg lg:text-xl sm:text-3xl">SANATA</h3>
+            </a>
+        </div>
+        <p class="text-white text-xs sm:absolute sm:left-1/2 sm:transform sm:-translate-x-1/2">© 2023 by Advaita Labs</p>
+        <div class="flex gap-4">
+            <a href="https://twitter.com/advaita_labs" target="_blank">
+                <img src="/assets/img/Twitter.png" alt="twitter" class="w-10  lg:w-12 h-10 lg:h-12"></a>
+        </div>
+    </footer>
+    <script>
+        // Nav
+        const menuButton = document.getElementById('menuButton');
+        const menu = document.getElementById('menu');
+        const menuwrapper = document.getElementById('menuwrapper');
+        const overlay = document.createElement('div'); // 创建背景层元素
+
+        overlay.classList.add('overlay'); // 添加样式类到背景层
+
+        menuButton.addEventListener('click', () => {
+            toggleMenu();
+        });
+
+        function toggleMenu() {
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('menu-mobile');
+            menuwrapper.classList.toggle('bg-[#0D1329]');
+
+
+            // 显示/隐藏背景层
+            if (menu.classList.contains('menu-mobile')) {
+                document.body.appendChild(overlay); // 将背景层添加到页面
+                document.body.style.overflow = 'hidden'; // 禁止页面滚动
+                document.documentElement.style.overflow = 'hidden'; // 禁止页面滚动（兼容性）
+                overlay.style.display = 'block'; // 显示背景层
+            } else {
+                document.body.style.overflow = ''; // 恢复页面滚动
+                document.documentElement.style.overflow = ''; // 恢复页面滚动（兼容性）
+                overlay.style.display = 'none'; // 隐藏背景层
+            }
+        }
+
+        // 点击背景层时关闭导航栏
+        overlay.addEventListener('click', () => {
+            toggleMenu();
+        });
+
+        // 点击菜单项后关闭导航栏
+        menu.addEventListener('click', () => {
+            if (menu.classList.contains('menu-mobile')) {
+                toggleMenu();
+            }
+        });
+
+        // 在窗口尺寸调整时关闭导航栏
+        window.addEventListener('resize', () => {
+            if (window.innerWidth >= 640 && menu.classList.contains('menu-mobile')) {
+                toggleMenu();
+            }
+        });
+
+
+        // scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                const targetId = this.getAttribute('href').substring(1);
+                const targetElement = document.getElementById(targetId);
+
+                if (targetElement) {
+                    const offset = window.innerHeight * 0.10; // 10% 的视口高度作为偏移量
+                    const targetPosition = targetElement.offsetTop - offset;
+
+                    window.scrollTo({top: targetPosition, behavior: 'smooth'});
+                }
+            });
+        });
+    </script>
+</html>
