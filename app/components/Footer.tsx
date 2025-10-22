@@ -54,7 +54,7 @@ const Footer = () => {
                   </svg>
                 </a>
                 <a
-                  href="mailto:contact@advaita-labs.com"
+                  href="mailto:akasha@advaita.xyz"
                   className="p-2 rounded-lg bg-gray-800/50 hover:bg-red-500/20 border border-gray-700 hover:border-red-500/30 transition-all duration-300 hover-scale"
                 >
                   <svg className="w-5 h-5 text-gray-400 hover:text-red-500 transition-colors duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -101,7 +101,7 @@ const Footer = () => {
                 {['About', 'Research', 'Contact'].map((link) => (
                   <li key={link}>
                     <a
-                      href={link === 'About' ? '/about' : link === 'Research' ? '/research' : 'mailto:contact@advaita-labs.com'}
+                      href={link === 'About' ? '/about' : link === 'Research' ? '/research' : 'mailto:akasha@advaita.xyz'}
                       className="text-white hover:text-red-500 transition-colors duration-200 hover-lift text-[14px]"
                       style={{ fontFamily: 'var(--font-ibm-plex-mono)' }}
                     >
@@ -123,12 +123,12 @@ const Footer = () => {
                 className="text-[14px]"
                 style={{ fontFamily: 'var(--font-geist-sans)' }}
               >
-                © 2024 Advaita Labs. All rights reserved.
+                © 2025 Advaita Labs. All rights reserved.
               </p>
             </div>
 
             {/* Right side - Policy Links */}
-            <div className="flex items-center gap-6">
+            {/* <div className="flex items-center gap-6">
               <a
                 href="#privacy-policy"
                 className="text-white hover:text-gray-300 transition-colors duration-200 hover-lift text-[14px]"
@@ -143,7 +143,7 @@ const Footer = () => {
               >
                 Terms of Service
               </a>
-            </div>
+            </div> */}
           </div>
         </div>
       </div>

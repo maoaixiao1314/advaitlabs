@@ -24,14 +24,14 @@ const HeroSection = () => {
               verifiably auditable, and natively incentivized through Proof of Causal Work.
             </p>
 
-            <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 opacity-0 animate-fade-in-up" style={{ animationDelay: '0.6s' }}>
+            {/* <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 opacity-0 animate-fade-in-up" style={{ animationDelay: '0.6s' }}>
               <button className="border border-red-500 text-red-500 hover:bg-red-500 hover:text-black px-6 sm:px-8 py-3 text-base sm:text-lg font-medium transition-all duration-300 hover-lift hover-glow rounded-lg">
                 Learn More
               </button>
               <button className="border border-white text-white hover:bg-white hover:text-black px-6 sm:px-8 py-3 text-base sm:text-lg font-medium transition-all duration-300 hover-lift rounded-lg">
                 View Documentation
               </button>
-            </div>
+            </div> */}
           </div>
 
           {/* Right side - Cube Image */}

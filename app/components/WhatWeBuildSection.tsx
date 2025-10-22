@@ -39,15 +39,16 @@ const WhatWeBuildSection = () => {
             <button 
               className="border border-red-500 text-red-500 hover:bg-red-500 hover:text-black px-6 sm:px-8 py-3 text-base sm:text-lg font-medium transition-all duration-300 rounded-lg hover-lift hover-glow"
               style={{ fontFamily: 'var(--font-ibm-plex-mono)' }}
+              onClick={() => window.open('https://docsend.com/view/x9p3pf9vkseknvt9', '_blank')}
             >
-              Explore Platform
+              Technical Whitepaper
             </button>
-            <button 
+            {/* <button 
               className="border border-white text-white hover:bg-white hover:text-black px-6 sm:px-8 py-3 text-base sm:text-lg font-medium transition-all duration-300 rounded-lg hover-lift"
               style={{ fontFamily: 'var(--font-ibm-plex-mono)' }}
             >
               Technical Whitepaper
-            </button>
+            </button> */}
           </div>
         </div>
       </div>

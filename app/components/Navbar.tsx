@@ -114,7 +114,7 @@ const Navbar = () => {
                 What We Build
               </button>
               <a
-                href="mailto:contact@advaita-labs.com"
+                href="mailto:akasha@advaita.xyz"
                 className={`border px-4 py-2 text-[14px] font-bold italic transition-all duration-200 ${
                   activeSection === 'contact'
                     ? 'border-red-500 text-red-500 hover:bg-red-500 hover:text-black'
